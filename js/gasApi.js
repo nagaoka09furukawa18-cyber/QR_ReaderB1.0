@@ -1,4 +1,4 @@
-const GAS_URL = ""https://script.google.com/macros/s/AKfycbxE0RtYUO36VNEX3XhwNhffFuXZG21poznxhp5yYVN67mtYkXQKUIaZoKvTa-trHsCUQg/exec";
+const GAS_URL = "https://script.google.com/a/macros/nktg.jp/s/AKfycbyRMKIMZeywOw9HmZfIDkaww-1-yDKjPqKPmJxWl_H4Chw4CyNymrwUqGxM-3Vzyunh/execc";
 
 let deviceId = localStorage.getItem('test_deviceId') || 'TEST-ID-' + Math.random().toString(36).substring(2, 8).toUpperCase();
 localStorage.setItem('test_deviceId', deviceId);
